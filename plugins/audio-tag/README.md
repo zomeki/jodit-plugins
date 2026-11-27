@@ -4,7 +4,7 @@ A jodit plugin to insert an audio tag.
 
 ## Dependencies
 
-* jodit 4.20+
+* jodit 4.21+
 
 ## License
 

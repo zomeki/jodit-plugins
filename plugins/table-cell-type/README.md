@@ -4,7 +4,7 @@ A jodit plugin to change type of table cells.
 
 ## Dependencies
 
-* jodit 4.20+
+* jodit 4.21+
 
 ## License
 

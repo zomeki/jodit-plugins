@@ -4,7 +4,7 @@ A Jodit plugin to edit extra attribute in the built-in video properties dialog.
 
 ## Dependencies
 
-* Jodit 4.19+
+* jodit 4.21+
 
 ## License
 

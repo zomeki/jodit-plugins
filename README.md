@@ -4,7 +4,7 @@ Extra plugins for jodit.
 
 ## Dependencies
 
-* jodit 4.20+
+* jodit 4.21+
 
 ## Plugins
 

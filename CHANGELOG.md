@@ -1,5 +1,9 @@
 # CHANGELOG
 
+## 0.6.0
+
+* Update jodit to 4.21.
+
 ## 0.5.0
 
 * Update jodit to 4.20.

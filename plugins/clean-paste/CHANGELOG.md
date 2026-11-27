@@ -1,5 +1,11 @@
 # CHANGELOG
 
+## 0.5.0
+
+* Update jodit to 4.21.
+* Replace `cleanPasteAllowedAttributes` with Jodit's `pasteKeepAttributes` option.
+* Rename `cleanPasteAllowedStyles` to `cleanPasteKeepStyles`.
+
 ## 0.4.0
 
 * Update jodit to 4.20.
