@@ -7,7 +7,7 @@ if (plugin) {
   const original = plugin.prototype.insertFromWordByType;
   plugin.prototype.insertFromWordByType = function(e, html, insertType, texts) {
     if (insertType === 'insert_by_clean_paste') {
-      this.j.selection.insertHTML(clean(html, this.j.options.cleanPasteAllowedAttributes, this.j.options.cleanPasteAllowedStyles));
+      this.j.selection.insertHTML(clean(html, this.j.options.pasteKeepAttributes, this.j.options.cleanPasteKeepStyles));
     } else {
       original.apply(this, [e, html, insertType, texts]);
     }
