@@ -36,6 +36,6 @@
     "sass": "^1.97.2"
   },
   "peerDependencies": {
-    "jodit": ">=4.20.0"
+    "jodit": ">=4.21.0"
   }
 }
